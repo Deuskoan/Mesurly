@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">Mesurly</string>
     <string name="title">Calculadora de escalas</string>
-    <string name="instructions">Completa dos campos y pulsa Calcular para obtener el valor que falta. Marca un campo para conservarlo; solo se borrará al pulsar Reiniciar.</string>
+    <string name="instructions">Completa dos campos y pulsa Calcular. Marca uno para conservarlo: Limpiar borra los demás y Reiniciar todos.</string>
     <string name="scale">Escala</string>
     <string name="drawing">Plano</string>
     <string name="real">Original</string>
@@ -16,6 +16,7 @@
     <string name="real_unit">Unidad de la medida real</string>
     <string name="invalid_number">Introduce valores numéricos mayores que cero.</string>
     <string name="result_too_large">El resultado es demasiado grande o demasiado pequeño para mostrarlo.</string>
+    <string name="fill_exactly_two">Completa exactamente dos campos para calcular el que falta.</string>
     <string name="reset">Reiniciar</string>
     <string name="clear">Limpiar</string>
     <string name="calculate">Calcular</string>

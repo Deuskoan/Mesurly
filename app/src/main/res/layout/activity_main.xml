@@ -11,9 +11,9 @@
         android:descendantFocusability="beforeDescendants"
         android:focusableInTouchMode="true"
         android:orientation="vertical"
-        android:paddingStart="20dp"
+        android:paddingStart="16dp"
         android:paddingTop="32dp"
-        android:paddingEnd="20dp"
+        android:paddingEnd="16dp"
         android:paddingBottom="32dp">
 
         <TextView
@@ -50,7 +50,7 @@
             android:layout_marginTop="24dp"
             android:background="@drawable/calculator_card"
             android:orientation="vertical"
-            android:padding="16dp">
+            android:padding="12dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -101,7 +101,7 @@
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
                             android:background="@android:color/transparent"
-                            android:contentDescription="@string/scale_value"
+                            android:autofillHints=""
                             android:paddingStart="8dp"
                             android:paddingEnd="0dp" />
                     </LinearLayout>
@@ -144,7 +144,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:contentDescription="@string/real_value" />
+                            android:autofillHints="" />
 
                         <Spinner
                             android:id="@+id/real_unit"
@@ -190,7 +190,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:contentDescription="@string/drawing_value" />
+                            android:autofillHints="" />
 
                         <Spinner
                             android:id="@+id/drawing_unit"
@@ -200,6 +200,15 @@
                 </LinearLayout>
             </LinearLayout>
         </LinearLayout>
+
+        <TextView
+            android:id="@+id/error"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:accessibilityLiveRegion="polite"
+            android:textColor="#B3261E"
+            android:visibility="gone" />
 
         <LinearLayout
             android:layout_width="match_parent"
@@ -220,7 +229,7 @@
                 style="@style/SecondaryActionButton"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
+                android:layout_marginStart="6dp"
                 android:layout_weight="1"
                 android:text="@string/clear" />
 
@@ -229,7 +238,7 @@
                 style="@style/PrimaryActionButton"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
+                android:layout_marginStart="6dp"
                 android:layout_weight="1"
                 android:text="@string/calculate" />
         </LinearLayout>

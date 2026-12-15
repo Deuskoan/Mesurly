@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">Mesurly</string>
     <string name="title">Scale calculator</string>
-    <string name="instructions">Fill in two fields and tap Calculate to get the missing value. Select a field to keep it; it will only be cleared when you tap Reset.</string>
+    <string name="instructions">Fill in two fields and tap Calculate. Select one to keep it: Clear removes the others; Reset clears all.</string>
     <string name="scale">Scale</string>
     <string name="drawing">Plan</string>
     <string name="real">Original</string>
@@ -16,6 +16,7 @@
     <string name="real_unit">Real measurement unit</string>
     <string name="invalid_number">Enter numeric values greater than zero.</string>
     <string name="result_too_large">The result is too large or too small to display.</string>
+    <string name="fill_exactly_two">Fill in exactly two fields to calculate the missing value.</string>
     <string name="reset">Reset</string>
     <string name="clear">Clear</string>
     <string name="calculate">Calculate</string>

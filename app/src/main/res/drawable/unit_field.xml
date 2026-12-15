@@ -1,0 +1,18 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/measurement_field" />
+    <item
+        android:width="12dp"
+        android:height="8dp"
+        android:gravity="end|center_vertical"
+        android:end="12dp">
+        <vector
+            android:width="12dp"
+            android:height="8dp"
+            android:viewportWidth="12"
+            android:viewportHeight="8">
+            <path
+                android:fillColor="#49454F"
+                android:pathData="M1,1 L11,1 L6,6 Z" />
+        </vector>
+    </item>
+</layer-list>

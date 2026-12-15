@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Mesurly</string>
+    <string name="title">Scale calculator</string>
+    <string name="instructions">Fill in two fields and tap Calculate to get the missing value. Select a field to keep it; it will only be cleared when you tap Reset.</string>
+    <string name="scale">Scale</string>
+    <string name="drawing">Plan</string>
+    <string name="real">Original</string>
+    <string name="scale_prefix">1:</string>
+    <string name="select_scale">Calculate the scale</string>
+    <string name="select_drawing">Calculate the plan measurement</string>
+    <string name="select_real">Calculate the real measurement</string>
+    <string name="scale_value">Scale denominator</string>
+    <string name="drawing_value">Plan measurement value</string>
+    <string name="real_value">Real measurement value</string>
+    <string name="drawing_unit">Plan measurement unit</string>
+    <string name="real_unit">Real measurement unit</string>
+    <string name="invalid_number">Enter numeric values greater than zero.</string>
+    <string name="result_too_large">The result is too large or too small to display.</string>
+    <string name="reset">Reset</string>
+    <string name="clear">Clear</string>
+    <string name="calculate">Calculate</string>
+    <string-array name="units">
+        <item>m</item>
+        <item>cm</item>
+        <item>mm</item>
+    </string-array>
+</resources>

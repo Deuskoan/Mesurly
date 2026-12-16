@@ -32,4 +32,20 @@ class ScaleCalculatorTest {
         assertEquals(0, n("0.25").compareTo(ScaleCalculator.real(
             n("0.5"), n("0.5"), ScaleCalculator.Unit.M, ScaleCalculator.Unit.M)))
     }
+
+    @Test
+    fun roundsCalculatedValuesToTwoDecimalPlaces() {
+        assertEquals(0, n("0.33").compareTo(ScaleCalculator.scale(
+            n("3"), ScaleCalculator.Unit.M, n("1"), ScaleCalculator.Unit.M)))
+        assertEquals(0, n("33.33").compareTo(ScaleCalculator.drawing(
+            n("3"), n("0.1"), ScaleCalculator.Unit.M, ScaleCalculator.Unit.MM)))
+        assertEquals(0, n("0.33").compareTo(ScaleCalculator.real(
+            n("1"), n("0.333"), ScaleCalculator.Unit.M, ScaleCalculator.Unit.M)))
+    }
+
+    @Test
+    fun roundsHalfUp() {
+        assertEquals(0, n("0.13").compareTo(ScaleCalculator.real(
+            n("1"), n("0.125"), ScaleCalculator.Unit.M, ScaleCalculator.Unit.M)))
+    }
 }

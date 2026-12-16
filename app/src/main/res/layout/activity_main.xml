@@ -1,7 +1,7 @@
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F6F4FA"
+    android:background="@color/mesurly_background"
     android:fillViewport="true"
     android:fitsSystemWindows="true">
 
@@ -23,7 +23,7 @@
             android:letterSpacing="0.08"
             android:text="@string/app_name"
             android:textAllCaps="true"
-            android:textColor="#6750A4"
+            android:textColor="@color/mesurly_terracotta"
             android:textSize="12sp" />
 
         <TextView
@@ -32,7 +32,7 @@
             android:layout_marginTop="8dp"
             android:fontFamily="sans-serif-medium"
             android:text="@string/title"
-            android:textColor="#211B2C"
+            android:textColor="@color/mesurly_text_primary"
             android:textSize="28sp" />
 
         <TextView
@@ -41,7 +41,7 @@
             android:layout_marginTop="8dp"
             android:lineSpacingExtra="3dp"
             android:text="@string/instructions"
-            android:textColor="#60596B"
+            android:textColor="@color/mesurly_text_secondary"
             android:textSize="15sp" />
 
         <LinearLayout
@@ -91,7 +91,7 @@
                             android:layout_height="wrap_content"
                             android:fontFamily="sans-serif-medium"
                             android:text="@string/scale_prefix"
-                            android:textColor="#4D397F"
+                            android:textColor="@color/mesurly_terracotta"
                             android:textSize="16sp" />
 
                         <EditText
@@ -207,7 +207,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:accessibilityLiveRegion="polite"
-            android:textColor="#B3261E"
+            android:textColor="@color/mesurly_error"
             android:visibility="gone" />
 
         <LinearLayout

@@ -11,7 +11,7 @@
             android:viewportWidth="12"
             android:viewportHeight="8">
             <path
-                android:fillColor="#49454F"
+                android:fillColor="@color/mesurly_text_secondary"
                 android:pathData="M1,1 L11,1 L6,6 Z" />
         </vector>
     </item>

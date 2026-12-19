@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Mesurly</string>
+    <string name="title">Calculadora d’escales</string>
+    <string name="instructions">Ompli dos camps i prem Calcula. Marca’n un per conservar-lo: Neteja esborra els altres i Reinicia tots.</string>
+    <string name="scale">Escala</string>
+    <string name="drawing">Plànol</string>
+    <string name="real">Original</string>
+    <string name="scale_prefix">1:</string>
+    <string name="select_scale">Calcular l’escala</string>
+    <string name="select_drawing">Calcular la mesura al plànol</string>
+    <string name="select_real">Calcular la mesura real</string>
+    <string name="scale_value">Denominador de l’escala</string>
+    <string name="drawing_value">Valor de la mesura al plànol</string>
+    <string name="real_value">Valor de la mesura real</string>
+    <string name="drawing_unit">Unitat de la mesura al plànol</string>
+    <string name="real_unit">Unitat de la mesura real</string>
+    <string name="invalid_number">Introdueix valors numèrics més grans que zero.</string>
+    <string name="result_too_large">El resultat és massa gran o massa petit per mostrar-lo.</string>
+    <string name="fill_exactly_two">Ompli exactament dos camps per calcular el que falta.</string>
+    <string name="reset">Reinicia</string>
+    <string name="clear">Neteja</string>
+    <string name="calculate">Calcula</string>
+    <string-array name="units">
+        <item>m</item>
+        <item>cm</item>
+        <item>mm</item>
+    </string-array>
+</resources>

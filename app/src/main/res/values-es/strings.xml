@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Mesurly</string>
+    <string name="title">Calculadora de escalas</string>
+    <string name="instructions">Completa dos campos y pulsa Calcular. Marca uno para conservarlo: Limpiar borra los demás y Reiniciar todos.</string>
+    <string name="scale">Escala</string>
+    <string name="drawing">Plano</string>
+    <string name="real">Original</string>
+    <string name="scale_prefix">1:</string>
+    <string name="select_scale">Calcular la escala</string>
+    <string name="select_drawing">Calcular la medida en el plano</string>
+    <string name="select_real">Calcular la medida real</string>
+    <string name="scale_value">Denominador de la escala</string>
+    <string name="drawing_value">Valor de la medida en el plano</string>
+    <string name="real_value">Valor de la medida real</string>
+    <string name="drawing_unit">Unidad de la medida en el plano</string>
+    <string name="real_unit">Unidad de la medida real</string>
+    <string name="invalid_number">Introduce valores numéricos mayores que cero.</string>
+    <string name="result_too_large">El resultado es demasiado grande o demasiado pequeño para mostrarlo.</string>
+    <string name="fill_exactly_two">Completa exactamente dos campos para calcular el que falta.</string>
+    <string name="reset">Reiniciar</string>
+    <string name="clear">Limpiar</string>
+    <string name="calculate">Calcular</string>
+    <string-array name="units">
+        <item>m</item>
+        <item>cm</item>
+        <item>mm</item>
+    </string-array>
+</resources>

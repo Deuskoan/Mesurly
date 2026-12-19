@@ -1,0 +1,13 @@
+<resources>
+    <color name="mesurly_background">#FFF9F0</color>
+    <color name="mesurly_surface">#FFFFFF</color>
+    <color name="mesurly_primary">#73571B</color>
+    <color name="mesurly_primary_container">#FFF4D1</color>
+    <color name="mesurly_primary_outline">#E5D39A</color>
+    <color name="mesurly_terracotta">#9C583C</color>
+    <color name="mesurly_text_primary">#332F28</color>
+    <color name="mesurly_text_secondary">#686358</color>
+    <color name="mesurly_outline">#DCD6C9</color>
+    <color name="mesurly_highlight_outline">#EDDFB5</color>
+    <color name="mesurly_error">#B3261E</color>
+</resources>
